@@ -19,3 +19,4 @@ Retrouvez ci-dessous mes dépôts publics de code, scripts d'analyse et ressourc
 {% endfor %}
 
 <p><a href="https://github.com" target="_blank">Voir tous mes dépôts directement sur GitHub &rarr;</a></p>
+
