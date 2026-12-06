@@ -10,6 +10,9 @@
 main:
   - title: "CV"
     url: /cv/
+
+  - title: "Enseignement"
+    url: /teaching/
     
   - title: "Publications"
     url: /publications/
@@ -17,12 +20,10 @@ main:
   - title: "Conférences"
     url: /talks/
 
-  - title: "Enseignement"
-    url: /teaching/
+  - title: "Distinctions et Prix"
+    url: /distinctions/
 
   - title: "Repositories"
     url: /repositories/
 
-  - title: "Distinctions et Prix"
-    url: /cv/
 
