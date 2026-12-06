@@ -7,15 +7,15 @@ redirect_from:
   - /about.html
 ---
 
-Je suis **professeur agrégé en technologies de l'information** au Département des sciences comptables de l'**Université du Québec à Trois-Rivières (UQTR)** et chercheur régulier à l'**Institut de recherche sur les PME (INRPME)** ainsi qu'au **Laboratoire de recherche sur l'information comptable des organisations (LaRICO)**. En 2026-2027, je suis également chercheur invité au *Research Institute for Statistics and Information Science (RISIS)* de la *Geneva School of Economics and Management* de l'**Université de Genève**.
+Je suis **professeur agrégé en technologies de l'information** au Département des sciences comptables de l'**Université du Québec à Trois-Rivières (UQTR)** et chercheur régulier à l'**Institut de recherche sur les PME (INRPME)** ainsi qu'au **Laboratoire de recherche sur l'information comptable des organisations (LaRICO)**. En 2026–2027, je suis également **professeur invité** au *Research Institute for Statistics and Information Science (RISIS)* de la *Geneva School of Economics and Management* de l'**Université de Genève**.
 
-Mes travaux de recherche portent principalement sur la transformation numérique des PME, l'analytique d'affaires, l'alignement stratégique des technologies de l'information, le télétravail ainsi que les approches méthodologiques configurationnelles (fsQCA et *Necessary Condition Analysis* - NCA).
+Mes recherches portent sur le développement et l'application de **méthodes quantitatives avancées** en gestion, en mettant l'accent sur l'**apprentissage automatique (*Machine Learning* – ML)**, l'**analyse des conditions nécessaires (*Necessary Condition Analysis* – NCA)**, les approches configurationnelles (**fsQCA**) ainsi que l'intégration des approches prédictives et causales en sciences sociales. J'applique ces méthodologies à l'analytique d'affaires, à la transformation numérique des PME, à l'alignement stratégique des technologies de l'information et au télétravail.
 
 ### Intérêts de recherche
-* Analytique de données et méthodes quantitatives (QCA, NCA)
-* Transformation numérique et nouveaux modèles d'affaires électroniques
-* Télétravail et gestion des ressources humaines numériques (e-HRM)
-* Technologies de l'information et performance des PME
+* **Méthodes quantitatives et science des données :** Apprentissage automatique (*Machine Learning*), modélisation prédictive et causale, analyse des conditions nécessaires (NCA) et analyse configurationnelle (fsQCA)
+* **Analytique d'affaires et intelligence artificielle :** Valorisation des données et aide à la décision dans les organisations
+* **Transformation numérique et performance des PME :** Alignement stratégique des TI, agilité organisationnelle et nouveaux modèles d'affaires électroniques
+* **Télétravail et gestion numérique des ressources humaines (e-HRM) :** Pratiques numériques RH, bien-être psychologique et rétention du personnel
 
 ### Formation académique
 * **Microprogramme de 2e cycle en gestion des organisations et intelligence artificielle**, Université Laval (2024–2025)
