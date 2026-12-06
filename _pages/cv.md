@@ -7,6 +7,8 @@ redirect_from:
   - /resume
 ---
 
+<p><a href="/files/CV_Francois_LEcuyer.pdf" target="_blank" class="btn btn--primary"><i class="fas fa-file-pdf" aria-hidden="true"></i> Télécharger mon CV (PDF)</a></p>
+
 <h2>Postes universitaires</h2>
 <ul>
   <li><strong>2026 – 2027 :</strong> Professeur invité, Research Institute for Statistics and Information Science (RISIS), <em>Université de Genève</em>, Suisse</li>
