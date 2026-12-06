@@ -11,16 +11,12 @@ author_profile: true
   <p><em>Chargement automatique des dépôts publics...</em></p>
 </div>
 
-<p style="margin-top: 20px;"><a id="lien-profil-gh" href="#" target="_blank" class="btn btn--primary">Voir tous mes dépôts sur GitHub &rarr;</a></p>
+<p style="margin-top: 20px;"><a href="https://github.com" target="_blank" class="btn btn--primary">Voir tous mes dépôts sur GitHub &rarr;</a></p>
 
 <script>
 (function() {
   var user = "1969Francois";
-  var profilUrl = "https://github.com" + user + "?tab=repositories";
   var apiUrl = "https://api." + "https://github.com" + user + "/repos?sort=updated";
-  
-  document.getElementById("lien-profil-gh").href = profilUrl;
-
   fetch(apiUrl)
     .then(function(r) { return r.json(); })
     .then(function(data) {
