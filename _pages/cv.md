@@ -7,11 +7,6 @@ redirect_from:
   - /resume
 ---
 
-<p><strong>Courriel :</strong> <a href="mailto:francois.lecuyer@uqtr.ca">francois.lecuyer@uqtr.ca</a><br>
-<strong>Affiliations :</strong> Département des sciences comptables (UQTR) &bull; INRPME &bull; LaRICO &bull; Professeur invité, RISIS – Université de Genève (2026–2027)</p>
-
-<hr>
-
 <h2>Postes universitaires</h2>
 <ul>
   <li><strong>2026 – 2027 :</strong> Professeur invité, Research Institute for Statistics and Information Science (RISIS), <em>Université de Genève</em>, Suisse</li>
