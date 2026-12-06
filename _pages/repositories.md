@@ -7,7 +7,7 @@ author_profile: true
 
 Retrouvez ci-dessous mes dépôts publics de code, scripts d'analyse et ressources partagées sur GitHub :
 
-<div id="github-repos">Chargement des dépôts...</div>
+<div id="github-repos">Chargement des dépôts22...</div>
 
 <script type="text/javascript">
 (function() {
